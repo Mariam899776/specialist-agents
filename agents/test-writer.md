@@ -101,7 +101,7 @@ test('a second booking on the same slot is rejected and does not add a row', asy
   const avail = (await api(`/api/doctors/${doctor.id}/availability`)).data;
   const day = avail.days.find(d => d.slots.length > 0);
   const slot = day.slots[0];
-  const body = { doctorId: doctor.id, day: day.day, startMin: slot.startMin, name: 'مريم', phone: '01021314935' };
+  const body = { doctorId: doctor.id, day: day.day, startMin: slot.startMin, name: 'مريم', phone: '01000000000' };
 
   const first = await api('/api/bookings', { body });
   assert.equal(first.status, 200);
